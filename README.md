@@ -24,7 +24,12 @@ I'm a final-year Network Engineering student at INES-Ruhengeri and a remote cybe
 ## Certifications and training
 
 - Google Cybersecurity Professional Certificate (Sep 2026)
+  <img width="1051" height="816" alt="image" src="https://github.com/user-attachments/assets/cb99290c-2917-4505-8cad-caa02aa7aded" />
+
 - CompTIA Security+ (SY0-701) training course, Coursera (Nov 2026)
+
+  <img width="1052" height="790" alt="image" src="https://github.com/user-attachments/assets/2c5f0e88-2626-4fda-95f3-0b024e9a9d26" />
+
 - Fortinet NSE 4 (preparing)
 
 ## Connect
