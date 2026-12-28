@@ -1,5 +1,5 @@
 <p align = "center"> 
-  <img width="1536" height="1024" alt="Foundational Cybersecurity Knowledge Map" src="https://github.com/user-attachments/assets/8ca08b6d-1cbc-4adb-9a0a-fb53322934e8" />
+  <img width="1300" height="800" alt="Foundational Cybersecurity Knowledge Map" src="https://github.com/user-attachments/assets/8ca08b6d-1cbc-4adb-9a0a-fb53322934e8" />
 </p>
 
 
